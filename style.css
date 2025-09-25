@@ -1,0 +1,132 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    padding: 0px 100px;
+    margin: auto;
+    font-family: poppins;
+}
+/*en tete et menu de navigation*/
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu,a{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    text-decoration: none;
+    color: black;
+}
+.menu li a:hover {
+    color: blue;
+}
+/*main*/
+/*section 1 la bannière et ses elements*/
+.banniere{
+    background-image: url(backgroung_image.jpg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    height: 500px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    font-weight: normal;
+    justify-content: center;
+    font-size: 40px;
+    color: white;
+}
+
+/*section 2 titre, services, temoignage*/
+h2{
+    margin:auto;
+    margin-top: 50px;
+    width: 50%;
+    font-weight: normal; 
+    text-align: center;
+    font-size: 25px;
+}
+.services{
+    display: flex;
+    gap: 30px;
+    width: 70%;
+    margin: auto;
+    margin-top: 50px ;
+}
+.service{
+    text-align: center; 
+}
+.texte{
+    margin-top: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+.temoignage{
+    text-align: center;
+    margin:auto;
+    margin-top: 80px;
+    width: 40%;
+}
+h4{
+    display: flex;
+    justify-content: center;
+    color: gray;
+    font-weight: normal;
+    margin: 20px;  
+}
+/*Footer*/
+footer{
+    background-color: #5d3a96;
+    margin-bottom: 15px;
+}
+h5{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin-bottom: 20px;
+}
+.icons{
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 25px;
+    justify-content: center;
+}
+.icon{
+    color: lightgray;
+    padding-inline: 40px;
+}
+.menubas{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 30px;
+}
+h6{
+    color: lightgray;
+    font-size: 15px;
+    margin: 10px;
+    font-weight: lighter;
+}
+.lemenubas{
+    color: white;
+}
+.coor{
+    color: white;
+    list-style-type: none;
+    margin-left: 40px;
+}
+.point{
+    color: white;
+    margin-left: 50px;
+}
+.lienfoot{
+    color: white;
+    list-style-type: none;
+}
+
+
